@@ -6,9 +6,9 @@
 
 I'm a final-year Computer Science student at **SRM University-AP**, India. I build backend systems and applied AI, and I test how they behave when something fails. I want to start my engineering career in Japan.
 
-> はじめまして。サイラムと申します。サイと呼んでください。<br>
-> 2027年6月卒業予定の新卒エンジニアです。専門はバックエンドと機械学習です。<br>
-> 日本でキャリアをスタートしたいと考えています。
+> はじめまして、サイラムです。サイと呼んでください！ <br>
+> 2027年6月に大学を卒業予定で、バックエンド開発と機械学習を中心に取り組んでいます。<br>
+> 将来は日本でエンジニアとして働き、技術力を高めながら、実際のサービスやプロダクトの開発に貢献したいと考えています。
 
 [履歴書（日本語）](https://sairamkarthik.vercel.app/assets/resume/resume-ja.pdf) · [Résumé (English)](https://sairamkarthik.vercel.app/assets/resume/resume-en.pdf) · [Portfolio](https://sairamkarthik.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sairam-karthik-65b424291) · [Email](mailto:sairamkarthik2005@gmail.com)
 
