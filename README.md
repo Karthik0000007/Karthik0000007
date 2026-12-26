@@ -1,115 +1,79 @@
+# Sairam Karthik（サイラム・カルティク）
 
-# こんにちは 👋 | Hi, I'm Sairam Karthik
+**Software Engineer | Backend Systems & Applied AI**
 
-### Computer Science Undergraduate | Software Engineering | Applied AI
+**[日本語版プロフィールはこちら](https://github.com/Karthik0000007/Karthik0000007/blob/main/README.ja.md)**
 
-I'm a Computer Science undergraduate at **SRM University-AP**, interested in building practical software systems at the intersection of **Artificial Intelligence, Backend Engineering and Distributed Systems**.
+I'm a final-year Computer Science student at **SRM University-AP**, India. I build backend systems and applied AI, and I test how they behave when something fails. I want to start my engineering career in Japan.
 
-I enjoy taking ideas beyond experimentation — designing systems, developing APIs, integrating machine learning models, and evaluating reliability, performance and real-world constraints.
+> はじめまして。サイラムと申します。サイと呼んでください。<br>
+> 2027年6月卒業予定の新卒エンジニアです。専門はバックエンドと機械学習です。<br>
+> 日本でキャリアをスタートしたいと考えています。
 
-My engineering interests include:
-- Machine Learning and Multimodal AI
-- Backend Engineering and Distributed Systems
-- Retrieval-Augmented Generation (RAG)
-- ML Infrastructure and Reliable AI Systems
-- Privacy-Aware and Edge AI
+[履歴書（日本語）](https://sairamkarthik.vercel.app/assets/resume/resume-ja.pdf) · [Résumé (English)](https://sairamkarthik.vercel.app/assets/resume/resume-en.pdf) · [Portfolio](https://sairamkarthik.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sairam-karthik-65b424291) · [Email](mailto:sairamkarthik2005@gmail.com)
 
-🌏 **Career Interest:** Software engineering and AI opportunities in Japan.
+## At a glance
 
----
+| Item | Details |
+| --- | --- |
+| **Graduation** | June 2027 (expected) |
+| **Available from** | September 2027, anywhere in Japan |
+| **Japanese** | NAT-TEST 4Q (N4 equivalent), passed November 2026. Taking 3Q (N3 equivalent) in April 2027 |
+| **English** | Professional working proficiency |
+| **Time in Japan** | Two visits, in 2025 and 2026 (University of Toyama and Tokyo) |
 
-## 🔗 Connect With Me
+## Projects
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://sairamkarthik.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Karthik0000007)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+**[Event Analytics Platform](https://github.com/Karthik0000007/Event_Analytics_Platform)** · Go, Kafka, PostgreSQL, React<br>
+Event pipeline with idempotent writes, retries and a dead-letter queue. In a repeatable demo, it loses no events when the database goes down.<br>
+[README（日本語）](https://github.com/Karthik0000007/Event_Analytics_Platform/blob/main/README.ja.md)
 
-[Resume / CV](YOUR_RESUME_URL)
+**[Synapse AI](https://github.com/Karthik0000007/synapse-ai)** · Python, FastAPI, PostgreSQL, TypeScript<br>
+Bilingual RAG system that answers "why did we decide this?" and cites the source passage. Pilot-ready, with no independent security review yet.<br>
+[README（日本語）](https://github.com/Karthik0000007/synapse-ai/blob/main/README.ja.md)
 
----
+**[Risk Scoring System](https://github.com/Karthik0000007/Risk_Scoring_System)** · Python, FastAPI, scikit-learn, Kubernetes, Prometheus<br>
+SMS spam scoring API with a fallback and monitoring. Precision is 1.00 and recall 0.75, so it misses about one spam message in four.<br>
+[README（日本語）](https://github.com/Karthik0000007/Risk_Scoring_System/blob/main/README.ja.md)
 
-## 🛠️ Technical Skills
+**[AI Japanese Learning App](https://github.com/Karthik0000007/AI-Japanese-Learning-App)** · Python, FastAPI, PostgreSQL, Docker<br>
+Self-hosted study app with spaced repetition, Japanese-aware search and business Japanese. I built it for my own study.<br>
+[README（日本語）](https://github.com/Karthik0000007/AI-Japanese-Learning-App/blob/main/README.ja.md)
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+**Prototypes**
 
-### Artificial Intelligence & Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189F00?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat-square)
+- [Mimamori](https://github.com/Karthik0000007/mimamori): CI/CD supply-chain attack detection for GitHub organizations
+- [NexusCompute](https://github.com/Karthik0000007/NexusCompute): AI job scheduling on Kubernetes, with simulated GPUs
+- [KAI](https://github.com/Karthik0000007/KAI): offline voice companion in English and Japanese
 
-Areas: Model development, RAG, embeddings, multimodal AI, model evaluation and inference systems.
+I use AI coding tools, including Claude Code, across my projects. I set the goals, constraints and plan, and use automated tests and CI to check the results.
 
-### Backend & Data Engineering
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
+## Skills
 
-Areas: API design, event-driven architectures, database design and distributed data processing.
+**Languages**
 
-### Infrastructure & Engineering
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-Areas: Containerization, CI/CD, testing, observability, performance benchmarking and system design.
+**Backend and data**
 
----
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
 
-## 🏆 Achievements & Recognition
+**AI and machine learning**
 
-**Gold Medal — TOMIDAI Global SciFrontiers Workshop**  
-University of Toyama, Japan | 2025
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189F00?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat-square)
 
-- Recognized for developing a wearable bio-informatics health monitoring solution.
-- Participated in an international academic and research program at the University of Toyama.
+**Infrastructure**
 
----
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-## 🎓 Education
+## Awards in Japan
 
-**B.Tech — Computer Science and Engineering**  
-SRM University-AP
+**University of Toyama, TOMIDAI Global SciFrontiers**
 
-- Expected Graduation: June 2027
-- CGPA: 8.69 / 10
+- **2025: Best Presentation Award, Gold (1st of 15 teams).** Led an international team of three. We proposed a wearable sweat sensor that uses machine learning to look for early signs of disease.
+- **2026: Silver Award (2nd of 13 teams).** Adviser and presenter in an international team of seven.
 
----
+## Education
 
-## 📜 Certifications
-
-- **Oracle Certified — Java SE 17**
-
----
-
-## 🌐 Languages
-
-- English
-- Japanese — N4 (currently progressing toward N3)
-
----
-
-## 🎯 Currently Exploring
-
-- Production-oriented AI and ML systems
-- Distributed computing and scalable backend architecture
-- Privacy-preserving machine learning
-- Cloud infrastructure and deployment
-- Japanese technical communication
-
----
-
-<p align="center">
-  <i>Building reliable systems, learning continuously, and engineering for a global future.</i>
-</p>
+**B.Tech, Computer Science and Engineering**, SRM University-AP, India<br>
+Expected graduation: June 2027 · GPA 8.69 / 10
